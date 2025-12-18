@@ -1,0 +1,20 @@
+fastapi
+uvicorn[standard]
+transformers>=4.35.0
+sentence-transformers
+langchain>=0.1.0
+langchain-community
+langchain-huggingface
+langchain-core
+huggingface_hub[hf_xet]
+faiss-cpu
+torch  # versão CPU padrão
+pyvis==0.3.1
+pandas
+beautifulsoup4
+lxml
+requests
+pdf2image
+PyMuPDF
+pytesseract
+scikit-learn
